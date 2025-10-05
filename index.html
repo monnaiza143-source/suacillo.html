@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bais City National Science High School — Media, Information & Literature</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --emerald: #2ecc71;        /* emerald green */
+      --dark-blue: #0b3d91;    /* dark blue */
+      --accent: #0a5f3a;       /* darker emerald */
+      --bg: #f7fbf8;
+      --muted: #556677;
+      --maxwidth: 1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #f7fbf8 0%, #ffffff 100%);
+      color:#113;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    header{
+      background: linear-gradient(90deg, var(--dark-blue), var(--accent));
+      color: white;
+      padding: 28px 20px;
+      box-shadow: 0 6px 18px rgba(11,61,145,0.12);
+    }
+    .container{
+      max-width: var(--maxwidth);
+      margin: 22px auto;
+      padding: 0 18px;
+    }
+
+    .brand{
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+    .brand img{
+      width:72px;
+      height:72px;
+      object-fit:cover;
+      border-radius:10px;
+      border: 3px solid rgba(255,255,255,0.16);
+      background:white;
+    }
+    .brand h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:0.6px;
+      font-weight:700;
+      font-family: "Merriweather", serif;
+    }
+    .brand p{ margin:0; font-size:13px; opacity:0.95 }
+
+    nav{
+      margin-top:14px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .btn{
+      background:rgba(255,255,255,0.12);
+      color:white;
+      padding:8px 12px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+      font-size:13px;
+      border:1px solid rgba(255,255,255,0.06);
+    }
+
+    main{ display:grid; grid-template-columns: 1fr 360px; gap:26px; margin-top:18px; align-items:start; }
+    @media (max-width:980px){ main{ grid-template-columns: 1fr; } .brand img{width:64px;height:64px} }
+
+    /* Card */
+    .card{
+      background:white;
+      border-radius:12px;
+      padding:18px;
+      box-shadow: 0 6px 18px rgba(21,32,50,0.06);
+      border:1px solid rgba(12,20,30,0.03);
+    }
+
+    h2{ font-family: "Merriweather", serif; color:var(--dark-blue); margin:0 0 10px 0; }
+    p.lead{ color:var(--muted); margin-top:6px; line-height:1.5; font-size:15px; }
+
+    /* gallery */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:8px;
+    }
+    .gallery img{
+      width:100%;
+      height:100px;
+      object-fit:cover;
+      border-radius:8px;
+      border:1px solid rgba(0,0,0,0.04);
+    }
+    @media (max-width:540px){ .gallery{grid-template-columns: repeat(2,1fr);} .gallery img{height:80px;} }
+
+    /* formatted vs unformatted */
+    .example-block{ margin-top:12px; }
+    .formatted { background: linear-gradient(180deg, #ffffff, #f3fff6); padding:12px; border-radius:8px; border-left:4px solid var(--emerald); }
+    pre.unformatted{ background:#0b3d91; color:#eaf7ef; padding:12px; border-radius:8px; overflow:auto; font-family:monospace; font-size:13px; }
+
+    /* sidebar */
+    aside .small{ font-size:14px; color:var(--muted); }
+    .fb-embed{ width:100%; height:320px; border-radius:10px; border:1px solid rgba(0,0,0,0.06); overflow:hidden; }
+
+    footer{ text-align:center; margin:28px 0; color:var(--muted); font-size:13px; }
+    .meta{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:8px; }
+    .tag{ background:rgba(10,95,58,0.08); color:var(--accent); padding:6px 8px; border-radius:6px; font-weight:600; font-size:12px; }
+
+    /* subtle CTA */
+    .cta{
+      display:inline-block;
+      margin-top:10px;
+      background:var(--emerald);
+      color:white;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow: 0 8px 22px rgba(46,204,113,0.12);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <!-- Replace logo.png with a school logo if you have one -->
+          <img src="School logo.png" alt="School logo">        <div>
+          <h1>Bais City National Science High School</h1>
+          <p>Laurel St., Brgy. Hangyad, Bais City — STEM-focused secondary public science high school</p>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="https://www.facebook.com/BASCIAN" target="_blank" rel="noopener">Official Facebook</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main>
+      <!-- MAIN COLUMN -->
+      <section class="card" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About BCNSHS</h2>
+
+        <!-- Formatted content (headings, lists, bold) -->
+        <div class="formatted example-block">
+          <p class="lead"><strong>Bais City National Science High School (BCNSHS)</strong> is a DepEd-recognized science high school that provides a strong STEM curriculum, research opportunities, and extracurricular programs supporting academic and creative growth.</p>
+
+          <ul>
+            <li><strong>Grades:</strong> 7 to 12 (Junior & Senior High)</li>
+            <li><strong>Programs:</strong> Campus publications, science fairs, arts, sports, and school-based research projects.</li>
+          </ul>
+        </div>
+
+        <!-- Hypertext example -->
+        <div class="example-block" style="margin-top:12px">
+          <h3 style="margin-bottom:6px">Hypertext (links)</h3>
+          <p class="small">Visit the school's Facebook page to see photos, announcements, and school events: <a href="https://www.facebook.com/BASCIAN" target="_blank" rel="noopener">https://www.facebook.com/BASCIAN</a></p>
+        </div>
+
+        <hr style="margin:18px 0; border:none; border-top:1px solid rgba(10,20,30,0.04)">
+
+        <h3 style="margin-bottom:8px">Why BCNSHS matters?</h3>
+        <p class="lead">BCNSHS gives students strong science and research foundations that help learners prepare for STEM college courses and careers. The school supports student publications and local competitions that develop communication and leadership skills.</p>
+
+        <div style="margin-top:12px" class="meta">
+          <span class="tag">STEM</span>
+          <span class="tag">Research</span>
+          <span class="tag">Campus Life</span>
+        </div>
+      </section>
+
+        <div class="card">
+          <h2>Official Facebook</h2>
+          <p class="small">Embedded Facebook page (works when online):</p>
+          <div class="fb-embed">
+            <!-- Facebook page widget -->
+            <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FBASCIAN%2F&tabs=timeline&width=340&height=320&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+                    width="100%" height="320" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true" allow="encrypted-media"></iframe>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Bais City National Science High School</p>
+      <p style="font-size:12px; opacity:0.8">
+    </footer>
+  </div>
+</body>
+</html>
